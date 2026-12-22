@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhaarat Pachori — AI/ML Engineer &amp; Researcher</title>
+  <meta
+    name="description"
+    content="Bhaarat Pachori — AI/ML Engineer and Independent Researcher specializing in agentic LLM systems, multilingual pharmacovigilance, and production AI architecture."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      const saved = localStorage.getItem('theme');
+      if (saved === 'light' || saved === 'dark') {
+        document.documentElement.setAttribute('data-theme', saved);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <span class="status-dot" title="Open to research collaborations"></span>
+        <span>bhaarat-pachori</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#research">Research</a>
+        <a href="#service">Service</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Code</a>
+        <button
+          id="theme-toggle"
+          class="theme-btn"
+          type="button"
+          aria-label="Toggle dark or light theme"
+          title="Switch theme"
+        >
+          <span class="theme-icon" aria-hidden="true">☀️</span>
+          <span class="theme-label">Light</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero / Bio -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Bhaarat Pachori</h1>
+        <p class="subtitle">AI/ML Engineer &amp; Independent Researcher · Raleigh-Durham, NC</p>
+
+        <p>
+          I specialize in <strong>agentic LLM systems</strong> and <strong>generative AI architecture</strong>
+          for regulated healthcare and pharmaceutical environments. My independent research centers on
+          the <strong>Hunter-Judge</strong> architecture for multilingual adverse drug event (ADE) detection—which
+          ranked <strong>#1 worldwide</strong> in the 2026 ACL SMM4H-HeaRD Shared Task across 7 languages.
+        </p>
+        <p>
+          Alongside research, I bring <strong>14+ years of production software and data engineering</strong>
+          experience across pharma (GSK, Johnson &amp; Johnson), automotive (General Motors), and industrial
+          enterprises—currently serving as an AI Consultant at HCLTech for GSK.
+        </p>
+
+        <div class="link-row">
+          <a href="https://scholar.google.com/citations?user=sME3U3cAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="pill-link">Google Scholar</a>
+          <a href="https://www.researchgate.net/profile/Bhaarat-Pachori" target="_blank" rel="noopener noreferrer" class="pill-link">ResearchGate</a>
+          <a href="https://github.com/Bhaarat-Pachori" target="_blank" rel="noopener noreferrer" class="pill-link">GitHub</a>
+          <a href="https://github.com/Team-Bhramastra" target="_blank" rel="noopener noreferrer" class="pill-link">Team Bhramastra</a>
+          <a href="https://huggingface.co/bhpac/mdeberta-v3-hunter-smm4h2026-ade" target="_blank" rel="noopener noreferrer" class="pill-link">Hugging Face</a>
+          <a href="https://www.linkedin.com/in/bhpac/" target="_blank" rel="noopener noreferrer" class="pill-link">LinkedIn</a>
+          <button type="button" class="pill-link copy-email-btn" data-email="vbhaarat90@gmail.com">
+            Copy Email
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-photo-wrap">
+        <img src="assets/profile.jpg" alt="Bhaarat Pachori" class="hero-photo" />
+      </div>
+    </section>
+
+    <!-- Research & Publications -->
+    <section id="research" class="section">
+      <div class="section-header">
+        <div>
+          <h2>Research &amp; Publications</h2>
+          <p class="section-desc">
+            Five peer-reviewed papers &amp; accepted works on multilingual pharmacovigilance AI.
+          </p>
+        </div>
+        <div class="filter-group" role="group" aria-label="Filter publications">
+          <button type="button" class="filter-btn active" data-filter="all">All (5)</button>
+          <button type="button" class="filter-btn" data-filter="ade">Multilingual ADE</button>
+          <button type="button" class="filter-btn" data-filter="systems">Systems &amp; Infra</button>
+          <button type="button" class="filter-btn" data-filter="governance">Governance &amp; Empirical</button>
+        </div>
+      </div>
+
+      <div class="paper-list">
+        <!-- Paper 1 -->
+        <article class="paper-card highlight" data-tags="ade">
+          <div class="paper-thumb">
+            <div class="thumb-badge">
+              <span class="thumb-rank">#1 Worldwide</span>
+              <span class="thumb-metric">0.6653 F1</span>
+              <span class="thumb-sub">7 languages · 42.7k posts</span>
+            </div>
+          </div>
+          <div class="paper-body">
+            <div class="paper-meta">
+              <span class="venue-badge">ACL 2026 · SMM4H-HeaRD Workshop</span>
+              <span class="tag-text">System Description</span>
+            </div>
+            <h3 class="paper-title">
+              <a href="https://aclanthology.org/2026.smm4h-1.9/" target="_blank" rel="noopener noreferrer">
+                Bhramastra at #SMM4H-HeaRD 2026: A Multi-Stage Hunter-Judge Pipeline using DSPy-Optimized LLMs for Multilingual ADE Detection
+              </a>
+            </h3>
+            <p class="paper-authors">
+              <strong>Bhaarat Pachori</strong> (Team Bhramastra)
+            </p>
+            <p class="paper-summary">
+              Two-stage Hunter-Judge pipeline pairing a fine-tuned mDeBERTa-v3 high-recall Hunter (0.93 val recall)
+              with a DSPy-optimized Gemini 2.5 Flash Judge, ranking #1 globally across 42,736 test posts—including
+              0.5863 F1 on zero-shot Farsi.
+            </p>
+            <div class="paper-actions">
+              <a href="https://aclanthology.org/2026.smm4h-1.9/" target="_blank" rel="noopener noreferrer" class="action-link">ACL Anthology</a>
+              <a href="https://github.com/Team-Bhramastra/smm4h-task1-2026" target="_blank" rel="noopener noreferrer" class="action-link">Code</a>
+              <a href="https://huggingface.co/bhpac/mdeberta-v3-hunter-smm4h2026-ade" target="_blank" rel="noopener noreferrer" class="action-link">HF Model</a>
+              <button type="button" class="action-link drawer-toggle" data-target="abs-1">Abstract</button>
+              <button type="button" class="action-link drawer-toggle" data-target="bib-1">BibTeX</button>
+            </div>
+            <div id="abs-1" class="drawer-box abstract-box" hidden>
+              <p>
+                This system description paper presents the two-stage Hunter-Judge pipeline submitted as Team Bhramastra
+                to Task 1 of the SMM4H-HeaRD 2026 shared task on multilingual adverse drug event (ADE) detection.
+                Facing severe class imbalance (1:12.67 in training), Stage 1 (Hunter) uses a fine-tuned multilingual
+                mDeBERTa-v3 encoder with language-specific thresholds to flag 27.5% of candidate posts at high recall
+                (0.93 on validation). Stage 2 (Judge) routes only flagged candidates to a DSPy-optimized LLM
+                (Gemini 2.5 Flash, post-text only) to distinguish true ADEs from drug indications and emit a binary
+                verdict with a plain-language rationale, confirming 3.6% of posts. Evaluated on 42,736 unlabeled test
+                posts across 7 languages, the system ranked #1 worldwide with an overall F1 of 0.6653 (task mean 0.5465,
+                median 0.5798), including 0.5863 F1 on zero-shot Farsi (task median 0.3797).
+              </p>
+            </div>
+            <div id="bib-1" class="drawer-box bibtex-box" hidden>
+              <pre><code>@inproceedings{pachori2026bhramastra,
+  title={Bhramastra at #SMM4H-HeaRD 2026: A Multi-Stage Hunter-Judge Pipeline using DSPy-Optimized LLMs for Multilingual ADE Detection},
+  author={Pachori, Bhaarat},
+  booktitle={Proceedings of the 11th #SMM4H-HeaRD Workshop at ACL 2026},
+  year={2026},
+  month={jul},
+  url={https://aclanthology.org/2026.smm4h-1.9/}
+}</code></pre>
+              <button type="button" class="copy-bib-btn">Copy BibTeX</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Paper 2 -->
+        <article class="paper-card" data-tags="governance">
+          <div class="paper-thumb">
+            <div class="thumb-badge">
+              <span class="thumb-rank">25-Min Oral</span>
+              <span class="thumb-metric">9 Ablations</span>
+              <span class="thumb-sub">Paper #164 · Feb 2027</span>
+            </div>
+          </div>
+          <div class="paper-body">
+            <div class="paper-meta">
+              <span class="venue-badge">HEALTHINF 2027 · Full Regular Paper</span>
+              <span class="tag-text">Empirical Study</span>
+            </div>
+            <h3 class="paper-title">
+              Do LLM Pharmacovigilance Pipelines Need Prompt Optimization, Retrieval, and Agents? Evidence from Hunter-Judge for Multilingual Adverse Drug Event Detection
+            </h3>
+            <p class="paper-authors">
+              <strong>Bhaarat Pachori</strong>
+            </p>
+            <p class="paper-summary">
+              Evaluates 9 ablated Hunter-Judge configurations on 8,123 validation records, showing that clean
+              two-stage structural separation—not extra RAG or agentic complexity—drives the primary accuracy
+              (0.7312–0.7456 F1) and cost gains.
+            </p>
+            <div class="paper-actions">
+              <span class="muted-pill">Accepted Dec 2026 · Oral Presentation</span>
+              <button type="button" class="action-link drawer-toggle" data-target="abs-5">Abstract</button>
+              <button type="button" class="action-link drawer-toggle" data-target="bib-5">BibTeX</button>
+            </div>
+            <div id="abs-5" class="drawer-box abstract-box" hidden>
+              <p>
+                This full-length empirical study evaluates whether added pipeline complexity—DSPy prompt optimization,
+                FDA-label retrieval-augmented generation (RAG), INN drug-name mapping, and multi-step agentic
+                workflows—measurably improves multilingual ADE detection over simpler configurations. Re-evaluating
+                the Hunter-Judge pipeline across nine ablated conditions on the official 8,123-record SMM4H-HeaRD
+                validation set (plus a local 4B open-weights model baseline), the study compares Hunter-only screening
+                (0.4537 F1) against full and simplified Judge variants (0.7312–0.7456 F1) and a direct zero-shot LLM
+                baseline (0.7033 F1). Results show that two-stage structural separation (Hunter triage + Judge verification)
+                drives the primary accuracy and cost gains, while hand-written protocols perform comparably to
+                DSPy-compiled prompts and naive RAG/mapping can be neutralized by script mismatches in non-Latin
+                languages. The findings provide actionable validation guidance for safety teams: prioritize clean
+                two-stage structure, version pinning, and auditability before adding retrieval or agentic complexity.
+              </p>
+            </div>
+            <div id="bib-5" class="drawer-box bibtex-box" hidden>
+              <pre><code>@inproceedings{pachori2027empirical,
+  title={Do LLM Pharmacovigilance Pipelines Need Prompt Optimization, Retrieval, and Agents? Evidence from Hunter-Judge for Multilingual Adverse Drug Event Detection},
+  author={Pachori, Bhaarat},
+  booktitle={Proceedings of the 20th International Conference on Health Informatics (HEALTHINF 2027)},
+  year={2027},
+  note={Accepted Dec 2026}
+}</code></pre>
+              <button type="button" class="copy-bib-btn">Copy BibTeX</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Paper 3 -->
+        <article class="paper-card" data-tags="systems">
+          <div class="paper-thumb">
+            <div class="thumb-badge">
+              <span class="thumb-rank">200 RPS</span>
+              <span class="thumb-metric">0% Failure</span>
+              <span class="thumb-sub">p50 &lt; 0.8 ms cache</span>
+            </div>
+          </div>
+          <div class="paper-body">
+            <div class="paper-meta">
+              <span class="venue-badge">IEEE BIBM 2026 · TransAI Workshop</span>
+              <span class="tag-text">Production Systems · pp. 7100–7107</span>
+            </div>
+            <h3 class="paper-title">
+              Beyond Classification: The Hunter-Judge Multi-Agent Pipeline for High-Throughput Adverse Event Surveillance and Legacy System Integration
+            </h3>
+            <p class="paper-authors">
+              <strong>Bhaarat Pachori</strong>
+            </p>
+            <p class="paper-summary">
+              Production async microservice architecture (FastAPI, GCP Pub/Sub, dynamic GPU micro-batching,
+              LangGraph/DSPy + MCP/Redis gateway) sustaining 200 RPS under Locust load testing while discarding
+              72.5% of noise at zero LLM token cost.
+            </p>
+            <div class="paper-actions">
+              <span class="muted-pill">Paper S08202 · Dec 2026</span>
+              <button type="button" class="action-link drawer-toggle" data-target="abs-4">Abstract</button>
+              <button type="button" class="action-link drawer-toggle" data-target="bib-4">BibTeX</button>
+            </div>
+            <div id="abs-4" class="drawer-box abstract-box" hidden>
+              <p>
+                This paper addresses the infrastructural bottlenecks that prevent high-accuracy NLP models from
+                operating in enterprise hospital and pharmaceutical environments—specifically synchronous HTTP blocking,
+                legacy database lock contention, and API rate-limit exhaustion. It implements Hunter-Judge as a
+                decoupled, asynchronous microservice pipeline combining a FastAPI gateway, Google Cloud Pub/Sub buffering,
+                dynamic GPU micro-batching (mDeBERTa-v3), and a LangGraph/DSPy Judge backed by a Model Context Protocol
+                (MCP) gateway and pre-warmed Redis cache (p50 &lt; 0.8 ms) for zero-trust FDA Structured Product Label
+                retrieval. Under Locust load testing replaying the 42,736-record SMM4H 2026 corpus, the ingestion edge
+                sustains 200 requests per second with 0% failure, discards 72.5% of noise at zero LLM token cost, and
+                reduces final alert volume by 96.36%. The paper also delineates the evaluated runtime core from a Phase 2
+                reference blueprint covering OpenTelemetry FDA 21 CFR Part 11 auditability, HITL checkpoints, and
+                PSI-triggered drift retraining.
+              </p>
+            </div>
+            <div id="bib-4" class="drawer-box bibtex-box" hidden>
+              <pre><code>@inproceedings{pachori2026beyond,
+  title={Beyond Classification: The Hunter-Judge Multi-Agent Pipeline for High-Throughput Adverse Event Surveillance and Legacy System Integration},
+  author={Pachori, Bhaarat},
+  booktitle={2026 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)},
+  pages={7100--7107},
+  year={2026},
+  month={dec}
+}</code></pre>
+              <button type="button" class="copy-bib-btn">Copy BibTeX</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Paper 4 -->
+        <article class="paper-card" data-tags="systems governance">
+          <div class="paper-thumb">
+            <div class="thumb-badge">
+              <span class="thumb-rank">Invited Chapter</span>
+              <span class="thumb-metric">Springer CCIS</span>
+              <span class="thumb-sub">Observability &amp; Audit</span>
+            </div>
+          </div>
+          <div class="paper-body">
+            <div class="paper-meta">
+              <span class="venue-badge">Springer CCIS · Book Chapter</span>
+              <span class="tag-text">Extended Post-Publication</span>
+            </div>
+            <h3 class="paper-title">
+              Hunter-Judge: An Observability-Driven Agentic Architecture for Multilingual Pharmacovigilance
+            </h3>
+            <p class="paper-authors">
+              <strong>Bhaarat Pachori</strong>
+            </p>
+            <p class="paper-summary">
+              Invited post-publication expansion of HEALTHINF 2026 detailing an observability-driven Hunter-Judge
+              blueprint with structured decision rationales and audit logging for post-market drug-safety monitoring.
+            </p>
+            <div class="paper-actions">
+              <span class="muted-pill">Accepted Aug 2026</span>
+              <button type="button" class="action-link drawer-toggle" data-target="abs-3">Abstract</button>
+              <button type="button" class="action-link drawer-toggle" data-target="bib-3">BibTeX</button>
+            </div>
+            <div id="abs-3" class="drawer-box abstract-box" hidden>
+              <p>
+                Selected as an extended post-publication chapter from HEALTHINF 2026, this paper expands the
+                conceptual position paper into an observability-driven agentic architecture for multilingual
+                pharmacovigilance. It details how decoupling lightweight multilingual screening from downstream LLM
+                adjudication enables predictable cost control and traceable safety decisions across languages.
+                Emphasizing operational observability and regulatory accountability, the architecture embeds structured
+                decision rationales and audit logging directly into the triage workflow. Together, these mechanisms
+                provide a practical blueprint for deploying auditable AI in post-market drug-safety monitoring.
+              </p>
+            </div>
+            <div id="bib-3" class="drawer-box bibtex-box" hidden>
+              <pre><code>@incollection{pachori2026hunterjudge,
+  title={Hunter-Judge: An Observability-Driven Agentic Architecture for Multilingual Pharmacovigilance},
+  author={Pachori, Bhaarat},
+  booktitle={Communications in Computer and Information Science (CCIS)},
+  publisher={Springer},
+  year={2026},
+  note={Invited post-publication expansion of HEALTHINF 2026}
+}</code></pre>
+              <button type="button" class="copy-bib-btn">Copy BibTeX</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Paper 5 -->
+        <article class="paper-card" data-tags="governance">
+          <div class="paper-thumb">
+            <div class="thumb-badge">
+              <span class="thumb-rank">Oral Paper</span>
+              <span class="thumb-metric">FDA / EMA</span>
+              <span class="thumb-sub">Marbella, Spain · 2026</span>
+            </div>
+          </div>
+          <div class="paper-body">
+            <div class="paper-meta">
+              <span class="venue-badge">HEALTHINF 2026 · SciTePress</span>
+              <span class="tag-text">Position Paper &amp; Oral</span>
+            </div>
+            <h3 class="paper-title">
+              Agentic AI in Pharmacovigilance: A Position Paper on Opportunities, Challenges, and Implementation
+            </h3>
+            <p class="paper-authors">
+              <strong>Bhaarat Pachori</strong>
+            </p>
+            <p class="paper-summary">
+              Establishes the architectural foundation for moving beyond single-pass GenAI toward auditable,
+              HITL-governed agentic workflows aligned with FDA, EMA, and CIOMS drug-safety expectations.
+            </p>
+            <div class="paper-actions">
+              <span class="muted-pill">Paper #233 · Mar 2026</span>
+              <button type="button" class="action-link drawer-toggle" data-target="abs-2">Abstract</button>
+              <button type="button" class="action-link drawer-toggle" data-target="bib-2">BibTeX</button>
+            </div>
+            <div id="abs-2" class="drawer-box abstract-box" hidden>
+              <p>
+                This position paper examines the translational gap between experimental natural language processing (NLP)
+                models and production-grade enterprise pharmacovigilance. It argues that moving beyond single-pass
+                Generative AI—which suffers from hallucinations, opaque scoring, and high inference costs—requires
+                agentic workflows that enforce clinical safety protocols and auditability. The paper outlines
+                architectural patterns for multilingual ADE extraction, human-in-the-loop (HITL) governance, and
+                regulatory alignment with evolving FDA/EMA/CIOMS expectations. It establishes the conceptual foundation
+                for decoupling high-recall screening from auditable, multi-step clinical reasoning in regulated
+                drug-safety environments.
+              </p>
+            </div>
+            <div id="bib-2" class="drawer-box bibtex-box" hidden>
+              <pre><code>@inproceedings{pachori2026agentic,
+  title={Agentic AI in Pharmacovigilance: A Position Paper on Opportunities, Challenges, and Implementation},
+  author={Pachori, Bhaarat},
+  booktitle={Proceedings of the 19th International Conference on Health Informatics (HEALTHINF 2026)},
+  publisher={SciTePress},
+  year={2026},
+  month={mar}
+}</code></pre>
+              <button type="button" class="copy-bib-btn">Copy BibTeX</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Academic Service & Recognition -->
+    <section id="service" class="section">
+      <h2>Academic Service &amp; Recognition</h2>
+      <div class="service-grid">
+        <div class="service-item">
+          <span class="service-role">#1 Global Rank</span>
+          <span class="service-detail">SMM4H-HeaRD 2026 Task 1 (Multilingual ADE Detection)</span>
+        </div>
+        <div class="service-item">
+          <span class="service-role">Session Chair</span>
+          <span class="service-detail">ACL 2026 Virtual Presentations · HEALTHINF 2026</span>
+        </div>
+        <div class="service-item">
+          <span class="service-role">Program Committee</span>
+          <span class="service-detail">IEEE CBMS 2027 (Regular Track) · IEEE CBMS 2026 (Main &amp; Track 2: Biomedical Signal and Image Processing)</span>
+        </div>
+        <div class="service-item">
+          <span class="service-role">Technical Reviewer</span>
+          <span class="service-detail">IJCNN 2025–2026</span>
+        </div>
+        <div class="service-item">
+          <span class="service-role">Expert Judge</span>
+          <span class="service-detail">Globee Awards (Technology &amp; Innovation), 2025–2026</span>
+        </div>
+        <div class="service-item">
+          <span class="service-role">Member</span>
+          <span class="service-detail">INSTICC</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Industry Experience -->
+    <section id="experience" class="section">
+      <h2>Industry Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-date">Dec 2024 — Present</div>
+          <div class="timeline-content">
+            <h3>AI Consultant · <span class="company">HCLTech (Client: GSK)</span></h3>
+            <p>
+              Architected an enterprise framework for authoring, versioning, and distributing custom Claude skills
+              org-wide (Intune/Tanium rollout, CI schema/risk governance), plus a Dataverse-backed AI connector
+              approval platform spanning Copilot Studio, M365 Copilot, and Claude. Built Copilot Studio + Databricks
+              agents integrating Microsoft Graph and Nexthink REST APIs for meeting-room network observability and
+              consent-gated HITL IT remediation.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">Sep 2021 — Sep 2024</div>
+          <div class="timeline-content">
+            <h3>Technical Lead, Artificial Intelligence · <span class="company">General Motors</span></h3>
+            <p>
+              Built a LangChain/LLM natural-language-to-SQL service over Flask REST API, trained neural networks
+              predicting optimal OTA vehicle software upgrade windows, implemented PySpark telemetry ETL pipelines,
+              and created a Python/Behave BDD vehicle simulation test framework.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">Mar 2020 — Sep 2021</div>
+          <div class="timeline-content">
+            <h3>Senior Software Engineer · <span class="company">Cognizant (Client: Caterpillar)</span></h3>
+            <p>
+              Built Snowflake ETL pipelines and a custom Python migration framework converting Azure Cosmos DB
+              (NoSQL) into structured Snowflake SQL tables without third-party licensing overhead.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">Oct 2019 — Jan 2020</div>
+          <div class="timeline-content">
+            <h3>Senior Python Engineer, Field Ops · <span class="company">Focal Systems</span></h3>
+            <p>
+              Built a Python/Flask microservices dashboard delivering near-real-time camera network health visibility
+              and proactive alerting for field technicians.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">Sep 2018 — Sep 2019</div>
+          <div class="timeline-content">
+            <h3>Senior Python Engineer, Machine Learning · <span class="company">BirlaSoft (Client: Johnson &amp; Johnson)</span></h3>
+            <p>
+              Built an AI-enabled clinical literature classification system supporting Adverse Drug Event reporting
+              and a Python/Flask + RASA NLP pharmacovigilance virtual assistant.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">2008 — 2015</div>
+          <div class="timeline-content">
+            <h3>Embedded &amp; Software Engineering Roles · <span class="company">Softdel (Checkpoint Systems), Motorola, Automotive Robotics</span></h3>
+            <p>
+              Embedded C/Linux/RTOS firmware (Blackfin DSP OTA upgrades), RFID web interfaces, and early production software engineering.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open Source & Models -->
+    <section id="projects" class="section">
+      <div class="section-header">
+        <h2>Open Source &amp; Models</h2>
+        <a href="https://github.com/Bhaarat-Pachori" target="_blank" rel="noopener noreferrer" class="more-link">
+          github.com/Bhaarat-Pachori →
+        </a>
+      </div>
+      <div class="project-grid">
+        <a
+          href="https://github.com/Team-Bhramastra/smm4h-task1-2026"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="project-card"
+        >
+          <div class="project-top">
+            <span class="project-name">Team-Bhramastra/smm4h-task1-2026</span>
+            <span class="lang-pill">Python · DSPy</span>
+          </div>
+          <p>
+            Official code for our #1 Worldwide SMM4H-HeaRD 2026 Hunter-Judge multilingual ADE detection pipeline.
+          </p>
+        </a>
+
+        <a
+          href="https://huggingface.co/bhpac/mdeberta-v3-hunter-smm4h2026-ade"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="project-card"
+        >
+          <div class="project-top">
+            <span class="project-name">bhpac/mdeberta-v3-hunter-smm4h2026-ade</span>
+            <span class="lang-pill">Hugging Face</span>
+          </div>
+          <p>
+            Fine-tuned multilingual mDeBERTa-v3 Stage-1 Hunter encoder for high-recall ADE candidate screening.
+          </p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section">
+      <h2>Education</h2>
+      <ul class="edu-list">
+        <li><strong>M.S., Computer Science (Big Data Analytics)</strong> — Rochester Institute of Technology (2016–2018)</li>
+        <li><strong>B.Tech, Electronics &amp; Communication</strong> — UP Technical University (2007)</li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <p>
+        © 2026 Bhaarat Pachori · Raleigh-Durham, NC.
+      </p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
